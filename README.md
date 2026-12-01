@@ -287,6 +287,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/siddhantkanchanwar/DSA/tree/master/0175-combine-two-tables) |
+| [0180-consecutive-numbers](https://github.com/siddhantkanchanwar/DSA/tree/master/0180-consecutive-numbers) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/siddhantkanchanwar/DSA/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0550-game-play-analysis-iv](https://github.com/siddhantkanchanwar/DSA/tree/master/0550-game-play-analysis-iv) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/siddhantkanchanwar/DSA/tree/master/0570-managers-with-at-least-5-direct-reports) |
