@@ -312,6 +312,7 @@ A collection of LeetCode questions
 | [1757-recyclable-and-low-fat-products](https://github.com/siddhantkanchanwar/DSA/tree/master/1757-recyclable-and-low-fat-products) |
 | [1789-primary-department-for-each-employee](https://github.com/siddhantkanchanwar/DSA/tree/master/1789-primary-department-for-each-employee) |
 | [1907-count-salary-categories](https://github.com/siddhantkanchanwar/DSA/tree/master/1907-count-salary-categories) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/siddhantkanchanwar/DSA/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Newton's Method
 |  |
 | ------- |
