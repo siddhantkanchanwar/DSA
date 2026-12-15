@@ -138,6 +138,7 @@ A collection of LeetCode questions
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/siddhantkanchanwar/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/siddhantkanchanwar/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/siddhantkanchanwar/DSA/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/siddhantkanchanwar/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/siddhantkanchanwar/DSA/tree/master/2942-find-words-containing-character) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/siddhantkanchanwar/DSA/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/siddhantkanchanwar/DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
