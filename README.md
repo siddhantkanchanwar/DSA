@@ -9,6 +9,7 @@ A collection of LeetCode questions
 | [0007-reverse-integer](https://github.com/siddhantkanchanwar/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/siddhantkanchanwar/DSA/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/siddhantkanchanwar/DSA/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/siddhantkanchanwar/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/siddhantkanchanwar/DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/siddhantkanchanwar/DSA/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/siddhantkanchanwar/DSA/tree/master/0172-factorial-trailing-zeroes) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/siddhantkanchanwar/DSA/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/siddhantkanchanwar/DSA/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/siddhantkanchanwar/DSA/tree/master/0509-fibonacci-number) |
 ## Binary Search
