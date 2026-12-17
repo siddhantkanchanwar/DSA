@@ -1,20 +1,20 @@
 class Solution {
 public:
+int binary(int low,int high,vector<int> &nums,int target){
+    int mid = (low+high)/2;
+    if(low>high) return -1;
+    if(nums[mid]>target){
+        return binary(low,mid-1,nums,target);
+    }
+    else if(nums[mid]<target){
+        return binary(mid+1,high,nums,target);
+    }
+    else return mid;
+
+}
     int search(vector<int>& nums, int target) {
-        int start =0;
-        int end = nums.size()-1;
-        while(start<=end){
-            int mid = (start+end)/2;
-            if(target>nums[mid]){
-                start=mid+1;
-            }
-            else if(target<nums[mid]){
-                end= mid-1;
-            }
-            else{
-                return mid;
-            }
-        }
-        return -1;
+        int n = nums.size();
+        return binary(0,n-1,nums,target);
+
     }
 };
