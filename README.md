@@ -307,6 +307,7 @@ A collection of LeetCode questions
 | [1174-immediate-food-delivery-ii](https://github.com/siddhantkanchanwar/DSA/tree/master/1174-immediate-food-delivery-ii) |
 | [1251-average-selling-price](https://github.com/siddhantkanchanwar/DSA/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/siddhantkanchanwar/DSA/tree/master/1280-students-and-examinations) |
+| [1341-movie-rating](https://github.com/siddhantkanchanwar/DSA/tree/master/1341-movie-rating) |
 | [1393-capital-gainloss](https://github.com/siddhantkanchanwar/DSA/tree/master/1393-capital-gainloss) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/siddhantkanchanwar/DSA/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1587-bank-account-summary-ii](https://github.com/siddhantkanchanwar/DSA/tree/master/1587-bank-account-summary-ii) |
