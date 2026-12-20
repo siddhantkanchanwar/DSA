@@ -31,6 +31,7 @@ A collection of LeetCode questions
 | [2235-add-two-integers](https://github.com/siddhantkanchanwar/DSA/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/siddhantkanchanwar/DSA/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/siddhantkanchanwar/DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/siddhantkanchanwar/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/siddhantkanchanwar/DSA/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/siddhantkanchanwar/DSA/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/siddhantkanchanwar/DSA/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/siddhantkanchanwar/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/siddhantkanchanwar/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/siddhantkanchanwar/DSA/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/siddhantkanchanwar/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/siddhantkanchanwar/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/siddhantkanchanwar/DSA/tree/master/2942-find-words-containing-character) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/siddhantkanchanwar/DSA/tree/master/2956-find-common-elements-between-two-arrays) |
