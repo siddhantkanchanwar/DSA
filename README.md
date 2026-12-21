@@ -361,4 +361,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/siddhantkanchanwar/DSA/tree/master/3024-type-of-triangle) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/siddhantkanchanwar/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
