@@ -1,5 +1,6 @@
 class Solution {
 public:
+// lecture 3 me hai
     ListNode* deleteDuplicates(ListNode* head) {
         ListNode* dummy= new ListNode(-1);
         ListNode* temp1=head;
