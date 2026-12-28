@@ -1,37 +1,18 @@
 class Solution {
 public:
-    ListNode* reverse(ListNode* head){
-        ListNode* current=head;
-        ListNode* prev=NULL;
-        while(current!=NULL){
-            ListNode* a = current->next;
-            current->next = prev;
-            prev=current;
-            current = a;
-        }
-        return prev;
-    }
     bool isPalindrome(ListNode* head) {
-        ListNode* slow = head;
-        ListNode* fast = head;
-        while(fast->next!=NULL and fast->next->next!=NULL){
-            slow = slow->next;
-            fast=fast->next->next;
+        vector<int> v;
+        while(head != NULL){
+            v.push_back(head->val);
+            head = head->next;
         }
-        ListNode* a = head;
-        ListNode* b = slow->next;
-        slow->next=NULL;
-        b = reverse(b);
-        ListNode* t1=a;
-        ListNode* t2=b;
-        while(t2!=NULL){
-            if(t1->val!=t2->val){
-                return false;
-            }
-            t1=t1->next;
-            t2=t2->next;
+
+        int i = 0, j = v.size()-1;
+        while(i < j){
+            if(v[i] != v[j]) return false;
+            i++;
+            j--;
         }
         return true;
-
     }
 };
