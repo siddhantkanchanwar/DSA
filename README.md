@@ -248,6 +248,7 @@ A collection of LeetCode questions
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/siddhantkanchanwar/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0169-majority-element](https://github.com/siddhantkanchanwar/DSA/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/siddhantkanchanwar/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 ## Counting
@@ -293,6 +294,7 @@ A collection of LeetCode questions
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/siddhantkanchanwar/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/siddhantkanchanwar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Trie
 |  |
@@ -389,6 +391,7 @@ A collection of LeetCode questions
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/siddhantkanchanwar/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/siddhantkanchanwar/DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/siddhantkanchanwar/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/siddhantkanchanwar/DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/siddhantkanchanwar/DSA/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/siddhantkanchanwar/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -410,4 +413,12 @@ A collection of LeetCode questions
 | ------- |
 | [0141-linked-list-cycle](https://github.com/siddhantkanchanwar/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/siddhantkanchanwar/DSA/tree/master/0142-linked-list-cycle-ii) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/siddhantkanchanwar/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/siddhantkanchanwar/DSA/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
