@@ -1,58 +1,28 @@
-// #include<stack>
-// using namespace std;
-// class Solution {
-// public:
-//     bool isValid(string s) {
-//         stack <char> st;
-//         for(auto x:s){
-//             if(x=='(' || x=='{' || x=='['){
-//                 st.push(x);
-//             }
-//             else{
-//                 if(st.empty()){
-//                     return false;
-//                 }
-//                 char top = st.top();
-//                 st.pop();
-//                 if(x==')' && top!='('){
-//                     return false;
-//                 }
-//                 if(x=='{' && top!='}'){
-//                     return false;
-//                 }
-//                 if(x=='[' && top!=']'){
-//                     return false;
-//                 }
-//             }
-//         }
-//         return st.empty();
-
-
-//     }
-// };
-
-#include <stack>
-#include <string>
-using namespace std;
-
 class Solution {
 public:
     bool isValid(string s) {
-        stack<char> st;
-        for (char ch : s) {
-            if (ch == '(' || ch == '[' || ch == '{') {
-                st.push(ch);
-            } else {
-                if (st.empty()) {
-                    return false;
-                }
-                char top = st.top();
+        stack<int> st;
+        if(s.size()<2){
+            return false;
+        }
+        for(int i = 0;i<s.size();i++){
+            if(s[i]=='(' or s[i]=='{' or s[i]=='['){
+                st.push(s[i]);
+            }
+            else if(st.empty()){
+                return false;
+            }
+            else if((s[i]==')' && st.top()=='(')or(s[i]==']' && st.top()=='[')or(s[i]=='}' && st.top()=='{')){
                 st.pop();
-                if (ch == ')' && top != '(') return false;
-                if (ch == ']' && top != '[') return false;
-                if (ch == '}' && top != '{') return false;
+            }
+            else{
+                return false;
             }
         }
-        return st.empty();
+        if(st.size()==0){
+            return true;
+        }
+        return false;
+    
     }
 };
