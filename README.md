@@ -54,6 +54,7 @@ A collection of LeetCode questions
 | [0258-add-digits](https://github.com/siddhantkanchanwar/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/siddhantkanchanwar/DSA/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/siddhantkanchanwar/DSA/tree/master/0657-robot-return-to-origin) |
+| [0682-baseball-game](https://github.com/siddhantkanchanwar/DSA/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/siddhantkanchanwar/DSA/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/siddhantkanchanwar/DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/siddhantkanchanwar/DSA/tree/master/1929-concatenation-of-array) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions
 | [0485-max-consecutive-ones](https://github.com/siddhantkanchanwar/DSA/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/siddhantkanchanwar/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0645-set-mismatch](https://github.com/siddhantkanchanwar/DSA/tree/master/0645-set-mismatch) |
+| [0682-baseball-game](https://github.com/siddhantkanchanwar/DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/siddhantkanchanwar/DSA/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/siddhantkanchanwar/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/siddhantkanchanwar/DSA/tree/master/0867-transpose-matrix) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions
 | [0020-valid-parentheses](https://github.com/siddhantkanchanwar/DSA/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/siddhantkanchanwar/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/siddhantkanchanwar/DSA/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/siddhantkanchanwar/DSA/tree/master/0682-baseball-game) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/siddhantkanchanwar/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Bracket Sequences
 |  |
